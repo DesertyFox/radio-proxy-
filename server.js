@@ -5,11 +5,11 @@ const app = express();
 app.use(cors());
 
 const STATIONS = {
-  radioroks: 'roks4songs',
-  hitfm:     'hit3songs',
-  kissfm:    'kiss3songs',
-  melodia:   'melodia3songs',
-  nashe:     'nasheradio3songs'
+  radioroks: 'roks',
+  hitfm:     'hit',
+  kissfm:    'kiss',
+  melodia:   'melodia',
+  nashe:     'nasheradio'
 };
 
 async function getTrack(endpoint) {
